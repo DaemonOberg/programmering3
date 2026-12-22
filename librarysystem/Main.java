@@ -17,29 +17,13 @@ public class Main {
         book1.reserve();
         book1.reserve();
         System.out.println(book1.isReserved() + " means the book has been reserved");
+        System.out.println(Book.getBookCount() + " is the book count");
         System.out.println();
 
-
-        if (book1.isReserved()) {
-            System.out.println(book1.getTitle() + " - " + book1.getStatus());
-            System.out.println(book1.getAuthor() + " the author");
-            System.out.println(book1.getYear() + " year created");
-            System.out.println(book1.getBorrowed() + " means the book is not borrowed");
-            System.out.println();
-        }
-        if (book2.isAvailable()) {
-            System.out.println(book2.getTitle() + " - " + book2.getStatus());
-            System.out.println(book2.getAuthor() + " the author");
-            System.out.println(book2.getYear() + " year created");
-            System.out.println(book2.getBorrowed() + " means the book is not borrowed");
-            System.out.println();
-        }
-        if (book3.isAvailable()) {
-            System.out.println(book2.getTitle() + " - " + book3.getStatus());
-            System.out.println(book3.getAuthor() + " the author");
-            System.out.println(book3.getYear() + " year created");
-            System.out.println(book3.getBorrowed() + " means the book is not borrowed");
-            System.out.println();
-        }
+        System.out.println(book1);
+        System.out.println();
+        System.out.println(book2);
+        System.out.println();
+        System.out.println(book3);
     }
 }

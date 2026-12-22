@@ -7,6 +7,8 @@ public class Book {
     private String author;
     private int year;
     private Status status;
+    // Count the total number of created books
+    private static int bookCount = 0;
 
     // Borrow the book if it is available
     public void borrow() {
@@ -66,6 +68,7 @@ public class Book {
         this.author = author;
         this.year = year;
         this.status = Status.AVAILABLE;
+        bookCount++;
     }
 
     // Get the book title
@@ -86,5 +89,16 @@ public class Book {
     // Get the current book status
     public Status getStatus() {
         return status;
+    }
+
+    // Get the book count
+    public static int getBookCount() {
+        return bookCount;
+    }
+
+    // Return the book information as a readable string
+    @Override
+    public String toString() {
+        return title + " - " + author + " - " + year + " - " + status;
     }
 }
